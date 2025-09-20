@@ -1,0 +1,7 @@
+{
+  "name": "AGDV4",
+  "description": "An application to manage and track deliveries with views for managers, drivers, and admins.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
